@@ -27,6 +27,7 @@
     gtag('js',new Date());
     var p={};try{if(/[?&]me=1/.test(location.search))localStorage.vmInternal="1";if(localStorage.vmInternal==="1")p.traffic_type="internal";}catch(e){}
     gtag('config','G-GBRE7PYD9C',p);
+    gtag('config','AW-18546550864');
     var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=G-GBRE7PYD9C';document.head.appendChild(g);
   }
   ['scroll','pointerdown','keydown','touchstart'].forEach(function(e){addEventListener(e,load,{once:true,passive:true});});
@@ -66,7 +67,13 @@ button.cta{border:0;font:inherit;cursor:pointer}
 <p style="color:#5e6c84;font-size:14px">By Schneiderman Tech · <a href="../">Product overview</a> · <a href="mailto:support@schneiderman.tech">support@schneiderman.tech</a></p>
 <script>
 function ev(n){try{if(window.gtag)gtag('event',n);else{window.dataLayer=window.dataLayer||[];dataLayer.push(['event',n]);}}catch(e){}}
-document.getElementById('install').addEventListener('click',function(){ev('jira_install_click');});
+document.getElementById('install').addEventListener('click',function(e){
+  ev('jira_install_click');
+  if(!window.gtag||e.ctrlKey||e.metaKey||e.shiftKey||e.button!==0)return;
+  e.preventDefault();var u=this.href,gone=false;function go(){if(!gone){gone=true;location.href=u;}}
+  gtag('event','conversion',{send_to:'AW-18546550864/YHptCN3T29IdENDQ14tF',transport_type:'beacon',event_callback:go});
+  setTimeout(go,800);
+});
 </script>
 </main>
 </body>
