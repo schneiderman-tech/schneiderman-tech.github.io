@@ -27,6 +27,7 @@
     gtag('js',new Date());
     var p={};try{if(/[?&]me=1/.test(location.search))localStorage.vmInternal="1";if(localStorage.vmInternal==="1")p.traffic_type="internal";}catch(e){}
     gtag('config','G-GBRE7PYD9C',p);
+    gtag('config','AW-18546550864');
     var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=G-GBRE7PYD9C';document.head.appendChild(g);
   }
   ['scroll','pointerdown','keydown','touchstart'].forEach(function(e){addEventListener(e,load,{once:true,passive:true});});
@@ -90,5 +91,11 @@ Not with our app. For any other app, check whether it needs an external account 
 <p>Questions or a diagram that won't render? Email support@schneiderman.tech.</p>
 <p><a class="cta" href="https://marketplace.atlassian.com/apps/1154212410/mermaid-diagram-editor-for-confluence?utm_source=website&amp;utm_medium=guide">Get it free on the Atlassian Marketplace</a></p>
 </main>
+<script>
+(function(){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="marketplace.atlassian.com"]');
+if(!a||!window.gtag||e.ctrlKey||e.metaKey||e.shiftKey||e.button!==0)return;
+e.preventDefault();var u=a.href,gone=false;function go(){if(!gone){gone=true;location.href=u;}}
+gtag('event','conversion',{send_to:'AW-18546550864/YHptCN3T29IdENDQ14tF',transport_type:'beacon',event_callback:go});setTimeout(go,800);});})();
+</script>
 </body>
 </html>
